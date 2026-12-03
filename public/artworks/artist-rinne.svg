@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="av1" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2E26"/>
+      <stop offset="60%" stop-color="#0F5C45"/>
+      <stop offset="100%" stop-color="#2FB584"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="200" fill="url(#av1)"/>
+  <!-- Halo Dreamcatcher -->
+  <circle cx="200" cy="165" r="105" stroke="#BBEBD6" stroke-opacity="0.45" stroke-width="2.5"/>
+  <circle cx="200" cy="165" r="88" stroke="#F3E6B3" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- Stylized Artist Silhouette with Paintbrush & Butterfly -->
+  <circle cx="200" cy="155" r="46" fill="#DDF5EA"/>
+  <path d="M148 158 C148 104 252 104 252 158 C258 205 245 245 232 252 L168 252 C155 245 142 205 148 158 Z" fill="#071D18" fill-opacity="0.88"/>
+  <circle cx="200" cy="162" r="34" fill="#F2FBF7"/>
+  <!-- Eyes & Blush -->
+  <path d="M182 162 Q188 156 194 162" stroke="#0B2E26" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M206 162 Q212 156 218 162" stroke="#0B2E26" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="180" cy="171" rx="6" ry="3.5" fill="#F6D6D9"/>
+  <ellipse cx="220" cy="171" rx="6" ry="3.5" fill="#F6D6D9"/>
+  <path d="M195 176 Q200 181 205 176" stroke="#0F5C45" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Kimono Collar Shoulders -->
+  <path d="M105 345 C115 268 152 240 200 240 C248 240 285 268 295 345 Z" fill="#1F9A6E"/>
+  <path d="M168 242 L200 296 L232 242" stroke="#F2FBF7" stroke-width="8" stroke-linejoin="round" fill="none"/>
+  <!-- Butterfly Hairpin -->
+  <g transform="translate(238 128) rotate(18)" fill="#F6D6D9">
+    <path d="M0 0 C-16 -14 -26 -2 -12 8 C-20 14 -6 22 0 10 Z"/>
+    <path d="M0 0 C16 -14 26 -2 12 8 C20 14 6 22 0 10 Z"/>
+  </g>
+  <circle cx="110" cy="115" r="4.5" fill="#F3E6B3"/>
+  <circle cx="298" cy="210" r="4" fill="#F3E6B3"/>
+</svg>

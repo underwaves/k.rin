@@ -1,0 +1,28 @@
+<!--
+  วิธีตั้งค่าใน Supabase Dashboard:
+  1. ไปที่ Authentication > Email Templates > Confirm signup
+  2. หัวข้อ (Subject): รหัส OTP ยืนยันการสมัครสมาชิก — Suichou ({{ .Token }})
+  3. วางโค้ด HTML ด้านล่างลงในช่อง Message Body แล้วกด Save
+  (และสามารถใช้แบบเดียวกันกับ Magic Link / Reset Password โดยเปลี่ยนข้อความหัวข้อได้ทันที)
+-->
+<div style="background-color:#071D18;padding:32px 16px;font-family:'IBM Plex Sans Thai',Tahoma,sans-serif;color:#E8FAF2;">
+  <div style="max-width:520px;margin:0 auto;background-color:#0B2E26;border:1px solid #2FB584;border-radius:24px;padding:32px;text-align:center;">
+    <p style="margin:0;font-size:12px;letter-spacing:4px;color:#F3E6B3;">夢の精霊 • SUICHOU ATELIER</p>
+    <h1 style="margin:10px 0 6px;font-size:26px;color:#F2FBF7;">Suichou</h1>
+    <p style="margin:0 0 24px;font-size:14px;color:#BBEBD6;">รหัสยืนยันตัวตน (OTP) สำหรับบัญชีสมาชิกของคุณ</p>
+
+    <div style="background-color:#071D18;border:1px dashed #8EDDBF;border-radius:18px;padding:20px;margin:0 auto 22px;">
+      <p style="margin:0 0 8px;font-size:12px;color:#8EDDBF;">กรอกรหัส 6 หลักนี้ที่หน้าเว็บไซต์</p>
+      <p style="margin:0;font-size:36px;font-weight:700;letter-spacing:10px;color:#F3E6B3;font-family:monospace;">
+        {{ .Token }}
+      </p>
+    </div>
+
+    <p style="margin:0 0 12px;font-size:13px;line-height:1.7;color:#DDF5EA;">
+      รหัสนี้มีอายุการใช้งานจำกัด และใช้ได้เพียงครั้งเดียว เพื่อความปลอดภัยกรุณาอย่าแจ้งรหัสนี้แก่ผู้อื่น
+    </p>
+    <p style="margin:0;font-size:12px;color:#8EDDBF;opacity:0.75;">
+      หากคุณไม่ได้ทำการร้องขอนี้ สามารถเพิกเฉยอีเมลฉบับนี้ได้ทันที
+    </p>
+  </div>
+</div>

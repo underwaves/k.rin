@@ -1,0 +1,405 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mint-50: #F2FBF7;
+  --mint-50-rgb: 242 251 247;
+  --mint-100: #DDF5EA;
+  --mint-100-rgb: 221 245 234;
+  --mint-200: #BBEBD6;
+  --mint-200-rgb: 187 235 214;
+  --mint-300: #8EDDBF;
+  --mint-300-rgb: 142 221 191;
+  --emerald-500: #2FB584;
+  --emerald-500-rgb: 47 181 132;
+  --emerald-600: #1F9A6E;
+  --emerald-600-rgb: 31 154 110;
+  --emerald-800: #0F5C45;
+  --emerald-800-rgb: 15 92 69;
+  --forest-900: #0B2E26;
+  --forest-900-rgb: 11 46 38;
+  --forest-950: #071D18;
+  --forest-950-rgb: 7 29 24;
+  --gold-glow: #F3E6B3;
+  --gold-glow-rgb: 243 230 179;
+  --blush: #F6D6D9;
+  --blush-rgb: 246 214 217;
+  --ink: #12312A;
+  --ink-rgb: 18 49 42;
+}
+
+/* Dark Mode — Enchanted Bioluminescent Night Forest */
+html.dark {
+  color-scheme: dark;
+  --ink: #E8FAF2;
+  --ink-rgb: 232 250 242;
+  background-color: #061814;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--mint-50);
+  color: var(--ink);
+  transition: background-color 0.45s ease, color 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-ibm-plex-sans-thai), system-ui, sans-serif;
+  background-color: var(--mint-50);
+  color: var(--ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.45s ease, color 0.35s ease;
+}
+
+html.dark body {
+  background-color: #061814;
+  color: #E8FAF2;
+}
+
+/* Washi Paper Subtle Grain Overlay */
+.washi-surface {
+  position: relative;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(142, 221, 191, 0.18), transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(243, 230, 179, 0.16), transparent 36%),
+    radial-gradient(circle at 80% 85%, rgba(47, 181, 132, 0.12), transparent 45%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(15, 92, 69, 0.012) 0px,
+      rgba(15, 92, 69, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  transition: background-color 0.45s ease;
+}
+
+html.dark .washi-surface {
+  background-color: #061814;
+  background-image:
+    radial-gradient(circle at 15% 22%, rgba(47, 181, 132, 0.16), transparent 44%),
+    radial-gradient(circle at 84% 16%, rgba(243, 230, 179, 0.1), transparent 36%),
+    radial-gradient(circle at 74% 78%, rgba(31, 154, 110, 0.14), transparent 48%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(142, 221, 191, 0.018) 0px,
+      rgba(142, 221, 191, 0.018) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Soft Glassmorphism Card (lightweight on mobile to prevent iOS WebKit GPU OOM) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(187, 235, 214, 0.85);
+  box-shadow: 0 14px 38px -16px rgba(15, 92, 69, 0.2);
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+@media (min-width: 768px) {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+
+html.dark .glass-card {
+  background: rgba(11, 46, 38, 0.88);
+  border-color: rgba(142, 221, 191, 0.22);
+  box-shadow:
+    0 18px 44px -16px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 0 rgba(187, 235, 214, 0.08);
+}
+
+@media (min-width: 768px) {
+  html.dark .glass-card {
+    background: rgba(11, 46, 38, 0.74);
+  }
+}
+
+.glass-forest {
+  background: rgba(11, 46, 38, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(142, 221, 191, 0.2);
+}
+
+/* Shoji Frame Border Accent */
+.shoji-frame {
+  position: relative;
+  border: 1px solid rgba(187, 235, 214, 0.9);
+  box-shadow:
+    inset 0 0 0 6px rgba(242, 251, 247, 0.65),
+    0 18px 42px -18px rgba(15, 92, 69, 0.22);
+}
+
+html.dark .shoji-frame {
+  border-color: rgba(142, 221, 191, 0.28);
+  box-shadow:
+    inset 0 0 0 6px rgba(7, 29, 24, 0.55),
+    0 20px 50px -16px rgba(0, 0, 0, 0.7),
+    0 0 32px -12px rgba(47, 181, 132, 0.28);
+}
+
+/* Dark Mode Automatic Contrast Polish for Form Controls & Emerald Accents */
+html.dark input:not([type='checkbox']):not([type='radio']),
+html.dark select,
+html.dark textarea {
+  background-color: rgba(7, 29, 24, 0.85) !important;
+  border-color: rgba(142, 221, 191, 0.28) !important;
+  color: #E8FAF2 !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: rgba(187, 235, 214, 0.45) !important;
+}
+
+html.dark .text-emerald-800,
+html.dark .text-emerald-800\/80,
+html.dark .text-emerald-800\/85,
+html.dark .text-emerald-800\/75,
+html.dark .text-emerald-800\/70,
+html.dark .text-emerald-700 {
+  color: #8EDDBF;
+}
+
+html.dark .border-mint-200,
+html.dark .border-mint-200\/70,
+html.dark .border-mint-200\/80,
+html.dark .border-mint-200\/60 {
+  border-color: rgba(142, 221, 191, 0.22);
+}
+
+html.dark .bg-white,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90,
+html.dark .bg-white\/85,
+html.dark .bg-white\/80,
+html.dark .bg-white\/75,
+html.dark .bg-white\/70,
+html.dark .bg-white\/60 {
+  background-color: rgba(11, 46, 38, 0.82);
+}
+
+html.dark .bg-mint-50,
+html.dark .bg-mint-50\/95,
+html.dark .bg-mint-50\/90,
+html.dark .bg-mint-50\/85,
+html.dark .bg-mint-50\/80,
+html.dark .bg-mint-50\/75,
+html.dark .bg-mint-50\/70,
+html.dark .bg-mint-50\/65,
+html.dark .bg-mint-50\/60,
+html.dark .bg-mint-50\/50 {
+  background-color: rgba(7, 29, 24, 0.86);
+}
+
+html.dark .bg-mint-100,
+html.dark .bg-mint-100\/80,
+html.dark .bg-mint-100\/70,
+html.dark .bg-mint-100\/60,
+html.dark .bg-mint-100\/55,
+html.dark .bg-mint-100\/50,
+html.dark .bg-mint-100\/40,
+html.dark .bg-mint-100\/30 {
+  background-color: rgba(15, 92, 69, 0.35);
+}
+
+html.dark .bg-mint-200\/70,
+html.dark .bg-mint-200\/60,
+html.dark .bg-mint-200\/50 {
+  background-color: rgba(142, 221, 191, 0.18);
+}
+
+html.dark .bg-blush\/80,
+html.dark .bg-blush\/70,
+html.dark .bg-blush\/60,
+html.dark .bg-blush\/50 {
+  background-color: rgba(159, 18, 57, 0.28);
+}
+
+html.dark .border-rose-200 {
+  border-color: rgba(251, 113, 133, 0.4);
+}
+
+html.dark .text-rose-900,
+html.dark .text-red-900 {
+  color: #fecdd3;
+}
+
+html.dark .text-rose-700 {
+  color: #fda4af;
+}
+
+/* Pure CSS Firefly Drift (iOS WebKit GPU-friendly) */
+@keyframes fireflyDrift {
+  0%, 100% {
+    opacity: 0.28;
+    transform: translate3d(0, 0, 0) scale(0.85);
+  }
+  45% {
+    opacity: 0.96;
+    transform: translate3d(10px, -18px, 0) scale(1.22);
+  }
+  75% {
+    opacity: 0.55;
+    transform: translate3d(-8px, 6px, 0) scale(0.95);
+  }
+}
+
+.firefly-drift {
+  animation: fireflyDrift var(--ff-dur, 5s) ease-in-out var(--ff-delay, 0s) infinite;
+}
+
+@keyframes sparkleFadeOut {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -75%) scale(0.25);
+  }
+}
+
+.sparkle-fade {
+  animation: sparkleFadeOut 1.1s ease-out forwards;
+}
+
+/* Silky 2D Butterfly Wing Flapping (100% iOS Safari/Chrome WebKit safe) */
+@keyframes bfFlapLeft {
+  0%, 100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  45% {
+    transform: scaleX(0.32) rotate(-4deg);
+  }
+}
+
+@keyframes bfFlapRight {
+  0%, 100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  45% {
+    transform: scaleX(0.32) rotate(4deg);
+  }
+}
+
+@keyframes bfGentleBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  45% {
+    transform: translateY(-2.5px);
+  }
+}
+
+.bf-wing-left {
+  transform-origin: right center;
+  animation: bfFlapLeft var(--bf-dur, 0.72s) cubic-bezier(0.42, 0, 0.58, 1) infinite;
+}
+
+.bf-wing-right {
+  transform-origin: left center;
+  animation: bfFlapRight var(--bf-dur, 0.72s) cubic-bezier(0.42, 0, 0.58, 1) infinite;
+}
+
+.bf-bob {
+  animation: bfGentleBob var(--bf-dur, 0.72s) cubic-bezier(0.42, 0, 0.58, 1) infinite;
+}
+
+/* Realistic Double-Jointed Dreamcatcher Feather Sway (no will-change on SVG <g>) */
+@keyframes dcCordSway {
+  0%, 100% {
+    transform: rotate(calc(var(--dc-deg, 5deg) * -1));
+  }
+  50% {
+    transform: rotate(var(--dc-deg, 5deg));
+  }
+}
+
+@keyframes dcFeatherFlutter {
+  0%, 100% {
+    transform: rotate(calc(var(--dc-fdeg, 7deg) * -1)) scaleX(1);
+  }
+  30% {
+    transform: rotate(calc(var(--dc-fdeg, 7deg) * 0.45)) scaleX(0.86);
+  }
+  55% {
+    transform: rotate(var(--dc-fdeg, 7deg)) scaleX(0.96);
+  }
+  80% {
+    transform: rotate(calc(var(--dc-fdeg, 7deg) * -0.35)) scaleX(0.88);
+  }
+}
+
+.dc-cord-sway {
+  animation: dcCordSway var(--dc-dur, 4.8s) cubic-bezier(0.44, 0.05, 0.56, 0.95) var(--dc-delay, 0s) infinite;
+}
+
+.dc-feather-flutter {
+  animation: dcFeatherFlutter var(--dc-fdur, 4.8s) cubic-bezier(0.44, 0.05, 0.56, 0.95) var(--dc-fdelay, 0.35s) infinite;
+}
+
+/* Fluid Typography Scale */
+.text-display-hero {
+  font-size: clamp(2.5rem, 6.2vw, 4.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.text-display-section {
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  line-height: 1.24;
+}
+
+/* Vertical Japanese Kakemono Text */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* Accessible Focus Rings */
+*:focus-visible {
+  outline: 2px solid var(--emerald-500);
+  outline-offset: 2px;
+}
+
+/* Refined Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--mint-50);
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #061814;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--mint-300);
+  border-radius: 9999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #1F9A6E;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--emerald-500);
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2E26"/>
+      <stop offset="52%" stop-color="#0F5C45"/>
+      <stop offset="100%" stop-color="#2FB584"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg9)"/>
+  <!-- Kakemono Hanging Scroll -->
+  <rect x="200" y="72" width="400" height="22" rx="11" fill="#F3E6B3"/>
+  <rect x="200" y="706" width="400" height="22" rx="11" fill="#F3E6B3"/>
+  <rect x="225" y="94" width="350" height="612" fill="#F2FBF7" fill-opacity="0.12" stroke="#BBEBD6" stroke-width="2.5"/>
+  <!-- Glowing Fern Frond -->
+  <g stroke="#8EDDBF" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M320 670 C340 500 390 320 465 155"/>
+    <path d="M352 540 C305 515 280 485 268 455"/>
+    <path d="M370 465 C315 435 285 398 275 360"/>
+    <path d="M392 385 C342 355 318 320 310 288"/>
+    <path d="M418 308 C378 282 362 252 356 226"/>
+    <path d="M362 520 C425 505 468 480 495 450"/>
+    <path d="M380 442 C442 422 486 392 515 355"/>
+    <path d="M402 362 C462 342 500 312 522 278"/>
+    <path d="M428 286 C474 268 504 242 518 214"/>
+  </g>
+  <!-- Small Dreamcatcher Floating Upper Left -->
+  <g transform="translate(315 215)" stroke="#F3E6B3" stroke-width="2">
+    <circle r="46" fill="#0B2E26" fill-opacity="0.45"/>
+    <polygon points="0,-42 30,-30 42,0 30,30 0,42 -30,30 -42,0 -30,-30" stroke-opacity="0.65" fill="none"/>
+    <circle r="6" fill="#F3E6B3"/>
+  </g>
+  <!-- Fireflies -->
+  <g fill="#F3E6B3">
+    <circle cx="490" cy="195" r="7"/><circle cx="285" cy="320" r="5"/>
+    <circle cx="515" cy="495" r="6"/><circle cx="310" cy="605" r="5"/>
+    <circle cx="455" cy="610" r="4.5"/><circle cx="425" cy="235" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDF5EA"/>
+      <stop offset="55%" stop-color="#BBEBD6"/>
+      <stop offset="100%" stop-color="#8EDDBF"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#F2FBF7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#2FB584" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0F5C45" stop-opacity="0.58"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <!-- Seigaiha pattern arc accents -->
+  <g stroke="#0F5C45" stroke-opacity="0.12" stroke-width="1.5" fill="none">
+    <circle cx="120" cy="700" r="110"/><circle cx="120" cy="700" r="80"/><circle cx="120" cy="700" r="50"/>
+    <circle cx="680" cy="140" r="120"/><circle cx="680" cy="140" r="85"/><circle cx="680" cy="140" r="50"/>
+  </g>
+  <!-- Gold Crescent Clasp -->
+  <path d="M400 72 C368 72 350 96 350 124 C350 154 374 176 400 176 C426 176 450 154 450 124 C450 96 432 72 400 72 Z" stroke="#0F5C45" stroke-width="10"/>
+  <circle cx="400" cy="196" r="14" stroke="#0F5C45" stroke-width="6" fill="#F3E6B3"/>
+  <line x1="400" y1="210" x2="400" y2="248" stroke="#0F5C45" stroke-width="6"/>
+  <!-- Shaker Orb -->
+  <circle cx="400" cy="430" r="188" fill="url(#orb)" stroke="#0F5C45" stroke-width="8"/>
+  <circle cx="400" cy="430" r="168" stroke="#F2FBF7" stroke-width="3" stroke-opacity="0.8"/>
+  <!-- Inner Spiderweb -->
+  <g transform="translate(400 430)" stroke="#0F5C45" stroke-opacity="0.45" stroke-width="1.8">
+    <polygon points="0,-145 102,-102 145,0 102,102 0,145 -102,102 -145,0 -102,-102" fill="none"/>
+    <polygon points="0,-90 64,-64 90,0 64,64 0,90 -64,64 -90,0 -64,-64" fill="none"/>
+    <line x1="0" y1="-165" x2="0" y2="165"/>
+    <line x1="-165" y1="0" x2="165" y2="0"/>
+    <line x1="-116" y1="-116" x2="116" y2="116"/>
+    <line x1="116" y1="-116" x2="-116" y2="116"/>
+  </g>
+  <!-- Shaker Charms inside -->
+  <g transform="translate(345 450) rotate(-14)" fill="#F6D6D9" stroke="#0F5C45" stroke-width="2">
+    <path d="M0 0 C-26 -22 -44 -4 -20 14 C-32 24 -10 34 0 14 Z"/>
+    <path d="M0 0 C26 -22 44 -4 20 14 C32 24 10 34 0 14 Z"/>
+  </g>
+  <g transform="translate(458 475) rotate(18) scale(0.8)" fill="#F3E6B3" stroke="#0F5C45" stroke-width="2">
+    <path d="M0 0 C-26 -22 -44 -4 -20 14 C-32 24 -10 34 0 14 Z"/>
+    <path d="M0 0 C26 -22 44 -4 20 14 C32 24 10 34 0 14 Z"/>
+  </g>
+  <!-- Beads & Fireflies inside -->
+  <circle cx="385" cy="535" r="14" fill="#2FB584"/>
+  <circle cx="425" cy="542" r="11" fill="#F3E6B3"/>
+  <circle cx="350" cy="515" r="9" fill="#F6D6D9"/>
+  <circle cx="460" cy="370" r="7" fill="#F3E6B3"/>
+  <circle cx="330" cy="355" r="6" fill="#F3E6B3"/>
+  <!-- Bottom Tassel Bead & Feather -->
+  <line x1="400" y1="618" x2="400" y2="665" stroke="#0F5C45" stroke-width="4"/>
+  <circle cx="400" cy="650" r="13" fill="#2FB584" stroke="#F2FBF7" stroke-width="3"/>
+  <path d="M400 668 C374 698 378 738 400 762 C422 738 426 698 400 668 Z" fill="#0F5C45"/>
+  <path d="M400 672 L400 758" stroke="#BBEBD6" stroke-width="2"/>
+  <!-- Specular shine -->
+  <path d="M275 340 C295 295 335 270 375 264" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-opacity="0.65"/>
+</svg>
